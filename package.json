@@ -1,0 +1,11 @@
+{
+  "name": "marvel-arena",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A fan fight simulator: pick fighters, press Let's go, see the winner. Runs in the browser, no build step.",
+  "scripts": {
+    "test": "node --test \"tests/*.test.js\"",
+    "calibrate": "node tests/calibrate.js",
+    "balance": "node tests/balance.js 100"
+  }
+}

@@ -1,0 +1,39 @@
+# Private work notes
+.ai-brain/
+.claude/
+
+# Secrets and local config
+.env
+.env.*
+*.jks
+*.keystore
+*.pem
+*.key
+key.properties
+local.properties
+google-services.json
+GoogleService-Info.plist
+firebase_options.dart
+firebase.json
+.firebaserc
+serviceAccount*.json
+*-adminsdk-*.json
+
+# Built apps and research output
+*.apk
+*.apks
+*.aab
+*.ipa
+*.dex
+build/
+work/
+evidence/
+apk/
+decompiled/
+
+# Misc
+node_modules/
+*.log
+.DS_Store
+.idea/
+.vscode/
