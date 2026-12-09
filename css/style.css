@@ -59,7 +59,14 @@ button:focus-visible, summary:focus-visible, a:focus-visible { outline: 2px soli
   background: linear-gradient(100deg, transparent, rgba(255, 255, 255, 0.95), transparent);
   transform: skewX(-20deg); opacity: 0; pointer-events: none;
 }
-.go { display: flex; justify-content: center; margin: 28px 0 8px; }
+/* "Let's go" stays at the bottom of the screen while the fighter list scrolls, so it is always easy to find */
+.go {
+  position: sticky; bottom: 0; z-index: 4; display: flex; justify-content: center;
+  margin: 20px -16px 0; padding: 22px 16px max(18px, env(safe-area-inset-bottom));
+  background: linear-gradient(to top, var(--bg) 55%, rgba(14, 16, 20, 0));
+  pointer-events: none;
+}
+.go .btn { pointer-events: auto; }
 
 /* home */
 .home { padding-top: 40px; }

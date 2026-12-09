@@ -8,7 +8,9 @@ There are no fight scenes. The computer plays the fight many times in the backgr
 
 ## Try it
 
-Double-click `index.html`. That is all. No install, no build, no server.
+**Play it online:** https://saajonsayrest.github.io/Fight-Arena/ (works on phones too).
+
+Or run it on your own computer. Double-click `index.html`. That is all. No install, no build, no server.
 
 ## What you can do
 
